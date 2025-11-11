@@ -1,0 +1,10 @@
+[project]
+name = "python-3-15-0a1-features"
+version = "0.1.0"
+description = "Demonstration of Python 3.15.0a1 (prerelease) features"
+requires-python = ">=3.15.0a1"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+

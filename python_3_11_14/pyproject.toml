@@ -1,0 +1,10 @@
+[project]
+name = "python-3-11-14-features"
+version = "0.1.0"
+description = "Demonstration of Python 3.11.0 to 3.11.14 features"
+requires-python = ">=3.11.14"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
